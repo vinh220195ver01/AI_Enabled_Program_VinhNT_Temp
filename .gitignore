@@ -2,3 +2,12 @@
 .claude/settings.local.json
 # temp file of the governance guard
 governance-checklist.md.tmp
+
+# Playwright / Node (local to this repo, not in the template)
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+.DS_Store
+*.log
